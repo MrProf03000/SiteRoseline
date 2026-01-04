@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Galerie photos - Roseline CORNILLET</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Soleil Levant Massage</h1>
+      <nav class="main-nav">
+        <a href="index.html">Accueil</a>
+        <a href="a-propos.html">À propos</a>
+        <a href="services.html">Services</a>
+        <a href="galerie.html" class="active">Galerie</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Galerie photos</h1>
+    <p>Découvrez l'ambiance de notre cabinet et les différentes prestations proposées.</p>
+
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="../ressources/cabinet 1.jpg" alt="Cabinet Soleil Levant Massage">
+      </div>
+      <div class="gallery-item">
+        <img src="../ressources/cabinet 3.jpg" alt="Cabinet intérieur">
+      </div>
+      <div class="gallery-item">
+        <img src="../ressources/exterieur cabinet.jpg" alt="Extérieur du cabinet">
+      </div>
+      <div class="gallery-item">
+        <img src="../ressources/photo interieur.jpg" alt="Espace détente">
+      </div>
+      <div class="gallery-item">
+        <img src="../ressources/Portrait 1.jpg" alt="Roseline CORNILLET">
+      </div>
+      <div class="gallery-item">
+        <img src="../ressources/Massage Oriental.jpg" alt="Massage Oriental">
+      </div>
+      <div class="gallery-item">
+        <img src="../ressources/massage du dos.jpg" alt="Massage du dos">
+      </div>
+      <div class="gallery-item">
+        <img src="../ressources/Massage Chi Nei Tsang.jpg" alt="Massage Chi Nei Tsang">
+      </div>
+      <div class="gallery-item">
+        <img src="../ressources/massage sur chaise amma.jpg" alt="Massage thaïlandais assis">
+      </div>
+      <div class="gallery-item">
+        <img src="../ressources/réflexologie plantaire.jpg" alt="Réflexologie plantaire">
+      </div>
+      <div class="gallery-item">
+        <img src="../ressources/pendule.jpg" alt="Soins énergétiques">
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Roseline CORNILLET</strong></p>
+      <p>6 La Buchère, 22510 Trébry • 06 64 39 41 74</p>
+      <p>&copy; 2026 Soleil Levant Massage</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelector('.nav-toggle').addEventListener('click', () => {
+      document.querySelector('.main-nav').classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
